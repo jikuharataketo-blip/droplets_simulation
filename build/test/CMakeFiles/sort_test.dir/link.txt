@@ -1,0 +1,1 @@
+/usr/bin/f95 -g CMakeFiles/sort_test.dir/sort_test.f90.o -o ../bin/sort_test  ../lib/liblib.a 
